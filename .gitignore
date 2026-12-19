@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+data/raw/*
+!data/raw/.gitkeep
+artifacts/models/*
+artifacts/results/*
+!artifacts/models/.gitkeep
+!artifacts/results/.gitkeep
+.streamlit/
